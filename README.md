@@ -1,0 +1,2 @@
+# Inventory-management-system-java-collection-framework-
+The Inventory Management System is a simple Java application used to manage products in a shop or store. It allows users to add, view, search, update, and delete product details. It uses Java Collection Framework, such as ArrayList and HashMap, to store and manage product information easily. Main Features: Add new products. View all products
